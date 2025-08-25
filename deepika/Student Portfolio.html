@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D. Deepika - Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* Reset */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: linear-gradient(135deg, #f9f7f7, #bde0fe);
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(90deg, #ff6f61, #ffb347);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        header h3 {
+            font-weight: 400;
+            font-size: 1.2rem;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            background: #ffb347;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #333;
+        }
+
+        section {
+            padding: 50px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .about, .skills, .projects, .contact {
+            margin-bottom: 50px;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+
+        .about h2, .skills h2, .projects h2, .contact h2 {
+            color: #ff6f61;
+            margin-bottom: 20px;
+        }
+
+        .skills-list, .projects-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .skill, .project {
+            background: #ffe0b2;
+            padding: 15px 20px;
+            border-radius: 10px;
+            flex: 1 1 200px;
+            transition: transform 0.3s, background 0.3s;
+        }
+
+        .skill:hover, .project:hover {
+            transform: translateY(-5px);
+            background: #ffcc80;
+        }
+
+        .contact p {
+            margin-bottom: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #ff6f61;
+            color: white;
+        }
+
+        /* Button */
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #ff6f61;
+            color: white;
+            border-radius: 50px;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #ff3b2f;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>D. Deepika</h1>
+        <h3>Computer Science Department</h3>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2>About Me</h2>
+        <p>Hello! I'm <strong>D. Deepika</strong>, a passionate Computer Science student with a love for coding, problem-solving, and building innovative projects. I enjoy exploring new technologies and constantly improving my skills to create meaningful solutions.</p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <h2>Skills</h2>
+        <div class="skills-list">
+            <div class="skill">HTML & CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">Python</div>
+            <div class="skill">Java</div>
+            <div class="skill">React.js</div>
+            <div class="skill">Node.js</div>
+            <div class="skill">SQL & Databases</div>
+            <div class="skill">Git & GitHub</div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <h2>Projects</h2>
+        <div class="projects-list">
+            <div class="project">
+                <h3>Portfolio Website</h3>
+                <p>Designed a personal portfolio website showcasing my skills, projects, and resume.</p>
+            </div>
+            <div class="project">
+                <h3>Task Manager App</h3>
+                <p>Developed a web app to manage tasks efficiently using JavaScript and local storage.</p>
+            </div>
+            <div class="project">
+                <h3>Library Management System</h3>
+                <p>Built a Java-based system to handle book inventory, issue, and return functionalities.</p>
+            </div>
+            <div class="project">
+                <h3>Chat Application</h3>
+                <p>Created a real-time chat application using Node.js and Socket.io.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>Contact Me</h2>
+        <p>Email: <a href="mailto:deepikajncw2027@gmail.com">deepikajncw2027@gmail.com</a></p>
+        <p>Feel free to reach out for collaborations, projects, or just to say hi!</p>
+        <a href="mailto:deepikajncw2027@gmail.com" class="btn">Send Email</a>
+    </section>
+
+    <footer>
+        &copy; 2025 D. Deepika. All Rights Reserved.
+    </footer>
+
+    <!-- JS for smooth scrolling -->
+    <script>
+        const links = document.querySelectorAll('nav a');
+        for(const link of links) {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                target.scrollIntoView({ behavior: 'smooth' });
+            });
+        }
+    </script>
+
+</body>
+</html>
